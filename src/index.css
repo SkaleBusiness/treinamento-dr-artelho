@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "ManualSans";
+  src: url("/fonts/NotoSans-Regular.ttf") format("truetype");
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ManualSans";
+  src: url("/fonts/NotoSans-Bold.ttf") format("truetype");
+  font-weight: 600 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ManualSans";
+  src: url("/fonts/NotoSans-Italic.ttf") format("truetype");
+  font-weight: 400 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ManualSans";
+  src: url("/fonts/NotoSans-BoldItalic.ttf") format("truetype");
+  font-weight: 600 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ManualSerif";
+  src: url("/fonts/NotoSerifDisplay-Bold.ttf") format("truetype");
+  font-weight: 500 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ManualSerif";
+  src: url("/fonts/NotoSerifDisplay-Italic.ttf") format("truetype");
+  font-weight: 400 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ManualSerif";
+  src: url("/fonts/NotoSerifDisplay-BoldItalic.ttf") format("truetype");
+  font-weight: 600 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ManualMono";
+  src: url("/fonts/JetBrainsMono-Regular.ttf") format("truetype");
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ManualMono";
+  src: url("/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+  font-weight: 600 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --navy-deep: #08182b;
+    --navy-ink: #0f2540;
+    --petroleum: #1f5678;
+    --blue-mid: #2e739e;
+    --blue-ice: #e6f4fe;
+    --paper-white: #ffffff;
+    --paper-tint: #f6f8fb;
+    --hairline: #dce4ee;
+  }
+
+  body {
+    font-family: "ManualSans", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #0f2540;
+    background-color: #f6f8fb;
+  }
+
+  h1, h2, .font-display {
+    font-family: "ManualSerif", "Playfair Display", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: "ManualMono", "JetBrains Mono", monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Editorial A4 Preview & Print Formatting */
+.a4-sheet {
+  background: #ffffff;
+  border: 1px solid #dce4ee;
+  box-shadow: 0 2px 12px rgba(8, 24, 43, 0.04);
+}
+
+.a4-dark-sheet {
+  background: linear-gradient(155deg, #08182b 0%, #0f2a47 58%, #153c61 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(8, 24, 43, 0.16);
+}
